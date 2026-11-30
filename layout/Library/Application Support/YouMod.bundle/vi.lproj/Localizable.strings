@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "Bật hỗ trợ chế độ toàn màn hình theo chiều dọc.";
 "OLD_QUALITY_PICKER" = "Dùng menu chọn chất lượng cũ";
 "OLD_QUALITY_PICKER_DESC" = "Đưa menu chọn chất lượng video về phiên bản cổ điển (hiển thị ngay toàn bộ danh sách độ phân giải).";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "Thêm lựa chọn tốc độ";
 "EXTRA_SPEED_DESC" = "Thêm nhiều lựa chọn tốc độ phát video, tối đa đến 10x.";
 "FORCE_MINIPLAYER" = "Ép dùng trình phát thu nhỏ";

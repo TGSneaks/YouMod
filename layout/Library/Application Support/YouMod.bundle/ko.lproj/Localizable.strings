@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "세로 전체화면 모드 지원을 활성화합니다.";
 "OLD_QUALITY_PICKER" = "이전 화질 선택 메뉴 사용";
 "OLD_QUALITY_PICKER_DESC" = "동영상 화질 선택 메뉴를 이전 버전(모든 해상도를 바로 나열)으로 되돌립니다.";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "추가 배속 옵션";
 "EXTRA_SPEED_DESC" = "최대 10배속까지 동영상 재생 속도 옵션을 추가합니다.";
 "FORCE_MINIPLAYER" = "미니플레이어 강제 사용";

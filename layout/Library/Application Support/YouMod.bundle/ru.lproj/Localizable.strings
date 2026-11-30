@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "Включает поддержку полноэкранного режима в портретной ориентации.";
 "OLD_QUALITY_PICKER" = "Использовать старое меню качества";
 "OLD_QUALITY_PICKER_DESC" = "Возвращает классическое меню выбора качества видео (сразу показывает список всех разрешений).";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "Дополнительные скорости";
 "EXTRA_SPEED_DESC" = "Добавляет больше вариантов скорости воспроизведения вплоть до 10x.";
 "FORCE_MINIPLAYER" = "Принудительный мини-плеер";

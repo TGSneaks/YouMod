@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "启用竖屏全屏模式支持。";
 "OLD_QUALITY_PICKER" = "使用旧版画质选择器";
 "OLD_QUALITY_PICKER_DESC" = "将视频画质选择菜单恢复为经典版本（立即列出所有分辨率）。";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "额外速度选项";
 "EXTRA_SPEED_DESC" = "添加更多视频播放速度选项，最高至 10 倍速。";
 "FORCE_MINIPLAYER" = "强制迷你播放器";

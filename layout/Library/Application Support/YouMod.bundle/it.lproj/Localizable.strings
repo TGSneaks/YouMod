@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "Abilita il supporto alla modalità schermo intero verticale.";
 "OLD_QUALITY_PICKER" = "Usa il vecchio selettore qualità";
 "OLD_QUALITY_PICKER_DESC" = "Ripristina il menu di selezione della qualità video alla versione classica (mostra subito l'elenco di tutte le risoluzioni).";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "Opzioni di velocità extra";
 "EXTRA_SPEED_DESC" = "Aggiunge ulteriori opzioni di velocità di riproduzione fino a 10x.";
 "FORCE_MINIPLAYER" = "Forza miniplayer";

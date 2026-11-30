@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "Enables portrait fullscreen mode support.";
 "OLD_QUALITY_PICKER" = "Use old quality picker";
 "OLD_QUALITY_PICKER_DESC" = "Reverts the video quality selection menu to the classic version (lists all resolutions immediately).";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "Extra speed options";
 "EXTRA_SPEED_DESC" = "Adds more video playback speed options up to 10x.";
 "FORCE_MINIPLAYER" = "Force miniplayer";

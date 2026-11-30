@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "เปิดใช้งานโหมดเต็มหน้าจอในแนวตั้ง";
 "OLD_QUALITY_PICKER" = "ใช้ตัวเลือกคุณภาพแบบเก่า";
 "OLD_QUALITY_PICKER_DESC" = "ใช้ตัวเลือกคุณภาพแบบเก่าเพื่อลิสต์คุณภาพวิดีโอได้เร็วขึ้น";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "เพิ่มตัวเลือกความเร็ววิดีโอ";
 "EXTRA_SPEED_DESC" = "เพิ่มตัวเลือกความเร็ววิดีโอถึง 10x";
 "FORCE_MINIPLAYER" = "บังคับใช้เครื่องเล่นขนาดเล็ก";

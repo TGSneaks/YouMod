@@ -188,6 +188,7 @@
 #define AutoFullScreen @"YouModAutoFullScreen"
 #define PortFull @"YouModPortraitFullscreen"
 #define OldQualityPicker @"YouModUseOldQualityPicker"
+#define AutoOpenAdvancedQuality @"YouModAutoOpenAdvancedQuality"
 #define ExtraSpeed @"YouModAddExtraSpeed"
 #define ForceMiniPlayer @"YouModForceMiniPlayer"
 #define AlwaysShowSeekbar @"YouModAlwaysShowSeekbar"
@@ -526,6 +527,11 @@ typedef NS_ENUM(NSUInteger, GestureSection) {
 
 @interface YTVideoQualitySwitchOriginalController (YouMod)
 @property (retain, nonatomic) YTVideoQualitySwitchRedesignedController *redesignedController;
+@end
+
+@interface YTVideoQualitySwitchRedesignedController (YouMod)
+- (void)showMenuFromView:(UIView *)view;
+- (void)showAdvancedMenuFromView:(UIView *)view;
 @end
 
 @interface UIView (YouMod)

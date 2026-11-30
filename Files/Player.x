@@ -694,6 +694,21 @@ static CGFloat YouModSpeedForHoldIndex(NSInteger index) {
 %end
 %end
 
+// YouTube can deep-link the player's "Quality" entry straight to the Advanced list
+// (command openMenuItemKey == "menu_item_video_quality_advanced" -> showAdvancedMenuFromView:).
+// Unless the user opts in, open the standard quick menu (Auto / Higher picture quality /
+// Data saver / Advanced) instead. The "Advanced" row inside that menu calls -showAdvancedMenu,
+// which is left untouched, so Advanced stays one tap away.
+%hook YTVideoQualitySwitchRedesignedController
+- (void)showAdvancedMenuFromView:(UIView *)view {
+    if (!IS_ENABLED(AutoOpenAdvancedQuality) && [self respondsToSelector:@selector(showMenuFromView:)]) {
+        [self showMenuFromView:view];
+        return;
+    }
+    %orig;
+}
+%end
+
 // Gestures - @bhackel (YTLitePlus)
 %hook YTWatchLayerViewController
 // invoked when the player view controller is either created or destroyed

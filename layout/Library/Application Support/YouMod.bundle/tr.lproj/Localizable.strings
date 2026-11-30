@@ -310,6 +310,8 @@
 "PORTRAIT_FULLSCREEN_DESC" = "Dikey tam ekran modu desteğini etkinleştirir.";
 "OLD_QUALITY_PICKER" = "Eski kalite seçiciyi kullan";
 "OLD_QUALITY_PICKER_DESC" = "Video kalitesi seçim menüsünü klasik sürüme döndürür (tüm çözünürlükleri hemen listeler).";
+"AUTO_OPEN_ADVANCED_QUALITY" = "Automatically Open Advanced Quality Menu";
+"AUTO_OPEN_ADVANCED_QUALITY_DESC" = "When YouTube tries to open the quality menu directly on the Advanced list, allow it. Off keeps YouTube's standard quality menu (Auto, Higher picture quality, Data saver, Advanced).";
 "EXTRA_SPEED" = "Ekstra hız seçenekleri";
 "EXTRA_SPEED_DESC" = "10 kata kadar daha fazla video oynatma hızı seçeneği ekler.";
 "FORCE_MINIPLAYER" = "Mini oynatıcıyı zorla";
