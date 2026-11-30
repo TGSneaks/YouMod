@@ -32,6 +32,14 @@ jobs:
           repository: ${{ inputs.repo }}
           path: YouMod
 
+      - name: Select newest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+          clang --version | head -1
+
       - name: Install dependencies
         run: brew install make ldid
 
