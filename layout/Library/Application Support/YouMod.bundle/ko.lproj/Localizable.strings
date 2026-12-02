@@ -578,3 +578,13 @@
 "SB_SKIP_ALERT_DURATION" = "건너뛰기 알림 표시 시간";
 "SB_UNSKIP_ALERT_DURATION" = "건너뛰기 취소 알림 표시 시간";
 "SB_MIN_DURATION_SLIDER" = "건너뛸 최소 구간 길이";
+"ASK_AI_BUTTON" = "Ask AI (Gemini)";
+"ASK_AI_SUMMARIZE" = "Summarize this video";
+"ASK_AI_KEY_POINTS" = "Key points with timestamps";
+"ASK_AI_EXPLAIN" = "Explain this video simply";
+"ASK_AI_OWN_QUESTION" = "Ask my own question";
+"ASK_AI_PROMPT_SUMMARIZE" = "Summarize this YouTube video: %@";
+"ASK_AI_PROMPT_KEY_POINTS" = "List the key points of this YouTube video, with timestamps: %@";
+"ASK_AI_PROMPT_EXPLAIN" = "Explain what this YouTube video is about in simple terms: %@";
+"ASK_AI_PROMPT_OWN_QUESTION" = "About this YouTube video (%@), ";
+"ASK_AI_COPIED" = "Question copied. Opening Gemini. If the box is empty, paste it.";
